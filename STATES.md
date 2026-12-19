@@ -13,6 +13,7 @@ root:
     state: verified
     note: The license of Massachusetts Institute of Technology.
     date: Dec. 19, 2026
+    is-osi: true
   
   # ...other licenses
 ```
@@ -41,9 +42,9 @@ It is used to identify the **current status** of this license:
 - **partial** -- Verified but only partial content.
 - **pending** -- Found clues but haven't received the full text yet.
 - **deprecated** -- Abandoned.
-- **unverified** -- Doubtful yet to be investigated..
+- **unverified** -- Doubtful yet to be investigated.
 
-When state is **pending**, you should used `clue` field
+When state is **pending**, you should use the `clue` field
 to identify the **clue file path** of this license.
 
 *e.g.*
@@ -59,8 +60,8 @@ root:
   # ...
 ```
 
-> note: There isn't any rules of `clue file`.
-> This is only a text file.
+> note: There aren't any rules of `clue file`.
+> It is only a text file.
 
 ### Field `note`
 
@@ -71,3 +72,8 @@ It is used to identify the **note** of a license.
 
 This field is **required**.
 It is used to identify the **last updated date** of this text.
+
+### Field `is-osi`
+
+This field is **optional**, default `false`.
+Whether this license is approved by OSI (Open Source Initiative).
