@@ -111,3 +111,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Afmparse
+      full-name: Afmparse License
+      path: license/Afmparse
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
