@@ -12,3 +12,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: AAL
+      full-name: Attribution Assurance License
+      path: licenses/AAL
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
