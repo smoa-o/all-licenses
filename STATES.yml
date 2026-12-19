@@ -40,3 +40,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Adobe-Display-PostScript
+      full-name: Adobe Display PostScript License
+      path: licenses/Adobe-Display-PostScript
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
