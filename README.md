@@ -4,10 +4,9 @@
 
 ---
 
-If you want to contribute to this repository,
-please submit PR **directly** to `community` branch.
+If you want to contribute to this repository, please see below.
 
-Please refer to `BRANCH.md` for branch rules.
+Refer to `BRANCH.md` for branch rules.
 
 When making contributions, please **set**
 the status for this license, which exists in
@@ -17,6 +16,6 @@ About `STATES.yml`, see `STATES.md` for states rules.
 
 ---
 
-That's all for this README. The most important aspect
+That's **all** for this README. The most important aspect
 of this project is breadth and completeness, not
 just laying out documents.

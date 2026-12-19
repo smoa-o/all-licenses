@@ -17,7 +17,12 @@ Please do **NOT** submit PR to this branch.
 This branch mainly stores license files that have **not** been approved by OSI.
 Please do **NOT** submit PR to this branch.
 
-## community
+## com/osi
 
 This branch is used for **community submission** of PR,
-and any PR should use it as a *springboard*.
+and any PR should use it as a *springboard* for branch `osi`.
+
+## com/non-osi
+
+This branch is used for **community submission** of PR,
+and any PR should use it as a *springboard* for branch `non-osi`.
