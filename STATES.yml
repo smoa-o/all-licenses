@@ -125,3 +125,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: AGPL-1.0-or-later
+      full-name: Affero General Public License v1.0 or later
+      path: licenses/AGPL-1.0-or-later
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
