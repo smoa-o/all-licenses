@@ -11,9 +11,9 @@ Please refer to `BRANCH.md` for branch rules.
 
 When making contributions, please **set**
 the status for this license, which exists in
-the `STATES.toml` branch root directory.
+the `STATES.yml` branch root directory.
 
-About `STATES.toml`, see `STATES.md` for states rules.
+About `STATES.yml`, see `STATES.md` for states rules.
 
 ---
 
