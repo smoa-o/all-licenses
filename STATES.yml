@@ -8,7 +8,7 @@ root:
 
     - name: 0BSD
       full-name: BSD Zero Clause License
-      path: license/0BSD
+      path: licenses/0BSD
       state: verified
       date: Dec. 19, 2026
       is-osi: true
