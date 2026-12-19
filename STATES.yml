@@ -33,3 +33,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Adobe-2006
+      full-name: Adobe Systems Incorporated Source Code License Agreement
+      path: licenses/Adobe-2006
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
