@@ -1,1 +1,7 @@
 root:
+    - name: 3D-Slicer-1.0
+      full-name: 3D Slicer License v1.0
+      path: licenses/3D-Slicer-1.0
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
