@@ -47,3 +47,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Adobe-Glyph
+      full-name: Adobe Glyph List License
+      path: licenses/Adobe-Glyph
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
