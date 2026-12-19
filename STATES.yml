@@ -19,3 +19,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Abstyles
+      full-name: Abstyles License
+      path: licenses/Abstyles
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
