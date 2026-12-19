@@ -114,7 +114,14 @@ root:
 
     - name: Afmparse
       full-name: Afmparse License
-      path: license/Afmparse
+      path: licenses/Afmparse
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
+
+    - name: AGPL-1.0-only
+      full-name: Affero General Public Licence v1.0 only
+      path: licenses/AGPL-1.0-only
       state: verified
       date: Dec. 19, 2026
       is-osi: true
