@@ -68,3 +68,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Advanced-Cryptics-Dictionary
+      full-name: Advanced Cryptics Dictionary License
+      path: licenses/Advanced-Cryptics-Dictionary
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
