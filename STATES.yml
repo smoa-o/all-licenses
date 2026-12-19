@@ -97,3 +97,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: AFL-2.1
+      full-name: Academic Free License v2.1
+      path: licenses/AFL-2.1
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
