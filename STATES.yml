@@ -132,3 +132,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: AGPL-3.0-only
+      full-name: GNU Affero General Public License v3.0 only
+      path: licenses/AGPL-3.0-only
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
