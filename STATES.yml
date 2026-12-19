@@ -54,3 +54,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: Adobe-Utopia
+      full-name: Adobe Utopia Font License
+      path: licenses/Adobe-Utopia
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
