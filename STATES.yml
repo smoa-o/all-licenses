@@ -26,3 +26,10 @@ root:
       state: verified
       date: Dec. 19, 2026
       is-osi: true
+
+    - name: AdaCore-doc
+      full-name: AdaCore Doc License
+      path: licenses/AdaCore-doc
+      state: verified
+      date: Dec. 19, 2026
+      is-osi: true
